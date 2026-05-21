@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Management System</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-container">
+                <i class="fas fa-landmark logo-icon"></i>
+            </div>
+            <span class="logo-text">BMS Portal</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item active" data-view="dashboard">
+                <a href="#" data-nav="dashboard"><i class="fas fa-chart-pie"></i> <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item" data-view="newResident">
+                <a href="#" data-nav="newResident"><i class="fas fa-user-plus"></i> <span>New Resident</span></a>
+            </li>
+            <li class="nav-item" data-view="officials">
+                <a href="#" data-nav="officials"><i class="fas fa-folder-open"></i> <span>Resident Records</span></a>
+            </li>
+            <li class="nav-item" data-view="blotter">
+                <a href="#" data-nav="blotter"><i class="fas fa-book"></i> <span>Blotter Records</span></a>
+            </li>
+            <li class="nav-item" data-view="residentList">
+                <a href="#" data-nav="residentList"><i class="fas fa-users"></i> <span>Residents List</span></a>
+            </li>
+            <li class="nav-item" data-view="reports">
+                <a href="#" data-nav="reports"><i class="fas fa-file-alt"></i> <span>Reports</span></a>
+            </li>
+            <li class="nav-item" data-view="settings">
+                <a href="#" data-nav="settings"><i class="fas fa-cogs"></i> <span>Settings</span></a>
+            </li>
+            <li class="nav-item logout">
+                <a href="#" data-nav="logout"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="top-header">
+            <div class="header-left">
+                <h1>BARANGAY MANAGEMENT SYSTEM</h1>
+                <p class="welcome-msg">Welcome back, <strong>Admin</strong></p>
+            </div>
+            <div class="header-right">
+                <div class="date-box">
+                    <i class="far fa-calendar-alt"></i>
+                    <span id="current-date">Loading Date...</span>
+                </div>
+                <div class="time-box">
+                    <i class="far fa-clock"></i>
+                    <span id="current-time">Loading Time...</span>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=0D9488&color=fff" alt="User">
+                </div>
+            </div>
+        </header>
+
+        <div class="content-scroll">
+            
+            <!-- Views -->
+            <section class="view" id="view-dashboard">
+                <!-- Statistics Cards -->
+                <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-info">
+                        <h3>Total Population</h3>
+                        <h2></h2>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-male"></i></div>
+                    <div class="stat-info">
+                        <h3>Male Residents</h3>
+                        <h2></h2>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-female"></i></div>
+                    <div class="stat-info">
+                        <h3>Female Residents</h3>
+                        <h2></h2>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-vote-yea"></i></div>
+                    <div class="stat-info">
+                        <h3>Registered Voters</h3>
+                        <h2></h2>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Two Column Section: Officials Table & Blotter Summary -->
+            <section class="data-section">
+                
+                <!-- Officials Table -->
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Current Barangay Officials</h2>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Committee</th>
+                                <th>Barangay Position</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+                <!-- Blotter Summary Cards -->
+                <div class="blotter-container">
+                    <div class="section-header">
+                        <h2>Blotter Summary</h2>
+                    </div>
+                    <div class="blotter-cards">
+                        <div class="blotter-card blue">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Settled Cases</h4>
+                            <h3>12</h3>
+                        </div>
+                        <div class="blotter-card green">
+                            <i class="fas fa-calendar-day"></i>
+                            <h4>Scheduled Cases</h4>
+                            <h3>5</h3>
+                        </div>
+                        <div class="blotter-card yellow">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <h4>Unscheduled</h4>
+                            <h3>3</h3>
+                        </div>
+                        <div class="blotter-card red">
+                            <i class="fas fa-times-circle"></i>
+                            <h4>Unsettled Cases</h4>
+                            <h3>1</h3>
+                        </div>
+                    </div>
+                </div>
+
+                </section>
+            </section>
+
+            <!-- New Resident / Add Officials view -->
+            <section class="view" id="view-newResident" style="display:none;">
+
+                <div class="data-section">
+                    <div class="table-container">
+                        <div class="section-header">
+                            <h2>Add Barangay Official</h2>
+                        </div>
+                        <div class="panel-body">
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label>Full Name</label>
+                                    <input id="official-fullName" type="text" placeholder="e.g., Juan S. Dela Cruz">
+                                </div>
+                                <div class="form-field">
+                                    <label>Committee</label>
+                                    <input id="official-committee" type="text" placeholder="e.g., Committee on Peace & Order">
+                                </div>
+                                <div class="form-field">
+                                    <label>Barangay Position</label>
+                                    <input id="official-position" type="text" placeholder="e.g., Punong Barangay">
+                                </div>
+                            </div>
+                            <button class="btn primary" id="btn-add-official">Add</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <div class="section-header">
+                            <h2>Add Resident</h2>
+                        </div>
+                        <div class="panel-body">
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label>Full Name</label>
+                                    <input id="resident-fullName" type="text" placeholder="e.g., Maria F. Garcia">
+                                </div>
+                                <div class="form-field">
+                                    <label>Address</label>
+                                    <input id="resident-address" type="text" placeholder="e.g., Zone 1">
+                                </div>
+                                <div class="form-field">
+                                    <label>Gender</label>
+                                    <select id="resident-gender">
+                                        <option value="">Select</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button class="btn primary" id="btn-add-resident">Add Resident</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resident Records view -->
+            <section class="view" id="view-officials" style="display:none;">
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Resident Records</h2>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Address</th>
+                                <th>Gender</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-residents-records">
+                            <tr><td colspan="3" class="muted">No residents yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Blotter Records view -->
+            <section class="view" id="view-blotter" style="display:none;">
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Blotter Records</h2>
+                    </div>
+                    <div class="panel-body">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label>Case Title</label>
+                                <input id="blotter-title" type="text" placeholder="e.g., Disturbance">
+                            </div>
+                            <div class="form-field">
+                                <label>Status</label>
+                                <select id="blotter-status">
+                                    <option value="Settled">Settled</option>
+                                    <option value="Scheduled">Scheduled</option>
+                                    <option value="Unscheduled">Unscheduled</option>
+                                    <option value="Unsettled">Unsettled</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn primary" id="btn-add-blotter">Add Blotter Record</button>
+                        <button class="btn" id="btn-save-blotter">Save Blotter Records</button>
+                    </div>
+                </div>
+
+                <div style="height:25px;"></div>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Case</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-blotter-records">
+                            <tr><td colspan="2" class="muted">No blotter records yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Residents List view -->
+            <section class="view" id="view-residentList" style="display:none;">
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Residents List</h2>
+                    </div>
+                    <div class="panel-body" style="padding-top:0;">
+                        <button class="btn" id="btn-save-residentList">Save Resident List</button>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Address</th>
+                                <th>Gender</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-residents-list">
+                            <tr><td colspan="3" class="muted">No residents yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Reports view -->
+            <section class="view" id="view-reports" style="display:none;">
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Reports</h2>
+                    </div>
+                    <div class="panel-body">
+                        <p class="muted" style="margin-bottom:12px;">Click save to generate a simple report summary (stored in localStorage).</p>
+                        <button class="btn primary" id="btn-save-reports">Save Reports</button>
+                        <div id="reports-output" style="margin-top:16px;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings view -->
+            <section class="view" id="view-settings" style="display:none;">
+                <div class="table-container">
+                    <div class="section-header">
+                        <h2>Settings</h2>
+                    </div>
+                    <div class="panel-body">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label>Barangay Name</label>
+                                <input id="settings-barangay" type="text" placeholder="e.g., Brgy. San Isidro">
+                            </div>
+                            <div class="form-field">
+                                <label>Admin Name</label>
+                                <input id="settings-admin" type="text" placeholder="e.g., Admin">
+                            </div>
+                        </div>
+                        <button class="btn primary" id="btn-save-settings">Save Settings</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
